@@ -349,11 +349,11 @@ is skipped without a GPU and the built extension.
 ## Citation
 
 ```bibtex
-@article{keidar2026dyrad,
+@inproceedings{keidar2026dyrad,
   title         = {DyRAD: Radar Novel View Synthesis for Dynamic Driving Scenes},
   author        = {Keidar, Merav and Borreda, Tomer and Nandakumar, Rajalakshmi and Litany, Or},
-  journal       = {arXiv preprint arXiv:2609.39841},
-  year          = {2026},
+  booktitle     = {International Conference on Learning Representations (ICLR)},
+  year          = {2027},
   eprint        = {2609.39841},
   archivePrefix = {arXiv},
   url           = {https://arxiv.org/abs/2609.39841}
